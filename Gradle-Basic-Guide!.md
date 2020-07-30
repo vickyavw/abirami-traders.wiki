@@ -6,7 +6,7 @@
 
 * In Git Bash, go to our cloned project location to execute gradle commands
 
-### # **Gradle basic commands**
+### **Gradle basic commands**
 
 * gradle wrapper
 * gradle build (to build application)
