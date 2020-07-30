@@ -8,10 +8,14 @@
 
 ### **Gradle basic commands**
 
-* gradle wrapper
+* gradle wrapper (needed only if you have different gradle version in your machine)
+> The Gradle wrapper allows us to run a build with a specified version and settings without the Gradle installation. This wrapper can be considered as a batch script on Windows and shell script for other OS. When we invoke the Gradle with the wrapper, it automatically downloads and builds the specified version.
 * gradle build (to build application)
+> If using gradle wrapper - ./gradlew build or sh gradlew build
 * gradle appRun (to run our application in localhost)
+> If using gradle wrapper - ./gradlew appRun or sh gradlew appRun
 To view application, url will be displayed in Git Bash once the appRun command is executed. Open the url in browser
 * gradle appRunDebug (to run our application in localhost in debugging mode)
+> If using gradle wrapper - ./gradlew appRunDebug or sh gradlew appRunDebug
 To debug in eclipse, right click project > Debug as > Debug Configuration > Configure url and port as localhost and 5005 (port no will be shown in Git Bash once you execute appRunDebug)
 
