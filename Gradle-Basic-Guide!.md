@@ -14,12 +14,11 @@
 > If using gradle wrapper - ./gradlew build or sh gradlew build
 * gradle appRun (to run our application in localhost)
 > If using gradle wrapper - ./gradlew appRun or sh gradlew appRun
-* gradle --stop (if gradle is failing with any weird errors, run this command to stop all gradle process and start the app/build again
-> If using gradle wrapper - ./gradlew --stop
 To view application, url will be displayed in Git Bash once the appRun command is executed. Open the url in browser
 * gradle appRunDebug (to run our application in localhost in debugging mode)
 > If using gradle wrapper - ./gradlew appRunDebug or sh gradlew appRunDebug
 To debug in eclipse, right click project > Debug as > Debug Configuration > Configure url and port as localhost and 5005 (port no will be shown in Git Bash once you execute appRunDebug). 
 
 Only after the eclipse starts debugging, the server will start in debug mode. Until that the app will wait to startup. So run the gradle debug command, then start debug mode in eclipse to start the app in debug mode.
-
+* gradle --stop (if gradle is failing with any weird errors, run this command to stop all gradle process and start the app/build again
+> If using gradle wrapper - ./gradlew --stop
