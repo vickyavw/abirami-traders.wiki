@@ -14,6 +14,8 @@
 > If using gradle wrapper - ./gradlew build or sh gradlew build
 * gradle appRun (to run our application in localhost)
 > If using gradle wrapper - ./gradlew appRun or sh gradlew appRun
+* gradle --stop (if gradle is failing with any weird errors, run this command to stop all gradle process and start the app/build again
+> If using gradle wrapper - ./gradlew --stop
 To view application, url will be displayed in Git Bash once the appRun command is executed. Open the url in browser
 * gradle appRunDebug (to run our application in localhost in debugging mode)
 > If using gradle wrapper - ./gradlew appRunDebug or sh gradlew appRunDebug
