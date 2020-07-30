@@ -9,22 +9,22 @@ $ ./gradlew appRun
     - URL: `localhost:9000/api/item`
     - Response body data type: JSON
     - Success code: 200 Ok
-* Add new note
+* Add new item
     - Method: `POST`
     - URL: `localhost:9000/api/item`
     - Success code: 201 Created
-* Get a note
+* Get an item
     - Method: `GET`
     - URL: `localhost:9000/api/item/{itemId}`
     - Response body data type: JSON
     - Success code: 200 Ok
-* Update a note
+* Update an item
     - Method: `PUT`
     - URL: `localhost:9000/api/item/{itemId}`
     - Request body data type: JSON
     - Response body data type: JSON
     - Success code: 200 Ok
-* Delete a note
+* Delete an item
     - Method: `DELETE`
     - URL: `localhost:9000/api/item/{itemId}`
     - Success code: 204 No Content
