@@ -10,6 +10,8 @@
 
 * gradle wrapper (needed only if you have different gradle version in your machine)
 > The Gradle wrapper allows us to run a build with a specified version and settings without the Gradle installation. This wrapper can be considered as a batch script on Windows and shell script for other OS. When we invoke the Gradle with the wrapper, it automatically downloads and builds the specified version.
+* gradle tasks (to see all tasks runnable from root project)
+> If using gradle wrapper - ./gradlew tasks or sh gradlew tasks
 * gradle build (to build application)
 > If using gradle wrapper - ./gradlew build or sh gradlew build
 * gradle appRun (to run our application in localhost)
