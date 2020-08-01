@@ -30,4 +30,10 @@
 
    **$ git push  (to push committed changes to repository)**
 
+* To Merge the changes from 1.0 branch to your branch, execute the following commands
+   **$ git checkout 1.0**
+   **$ git pull --rebase**
+   **$ git checkout <urBranch>**
+   **$ git rebase 1.0**
+
 **Note** : View "Gradle Basic Guide!" to learn how to create and deploy the build in localhost
