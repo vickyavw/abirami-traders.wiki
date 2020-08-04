@@ -15,11 +15,11 @@
 
 * Generate and add SSH Key to your GitHub account ( https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent )
 
-* Copy Clone URL in SSH (Copy this -> git@github.com:vickyavw/AbiramiCalendars.git )
+* Copy Clone URL in SSH (Copy this -> git@github.com:vickyavw/abirami-traders.git )
 
 * In Git Bash, go to the preferred location where you want to clone the repository and execute this command:
 
-    **$ git clone git@github.com:vickyavw/AbiramiCalendars.git**
+    **$ git clone git@github.com:vickyavw/abirami-traders.git**
 
 * Some common git commands : 
 
