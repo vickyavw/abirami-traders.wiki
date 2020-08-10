@@ -26,13 +26,13 @@ $ ./gradlew appRun
     - URL: `localhost:8080/api/products/{productId}`
     - Response body data type: JSON - Product object
     - Success code: 200 Ok
-## Update an item
+## Update an item `yet to be implemented`
     - Method: `PUT`
     - URL: `localhost:8080/api/products/{productId}`
     - Request body data type: JSON
     - Response body data type: JSON - Product object
     - Success code: 200 Ok
-## Delete an item
+## Delete an item `yet to be implemented`
     - Method: `DELETE`
     - URL: `localhost:8080/api/products/{productId}`
     - Success code: 204 No Content
