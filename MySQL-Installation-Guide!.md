@@ -2,6 +2,8 @@
 
 * Install MySQL on your machine
 
+* Make sure the port of MySQL is 3306
+
 * Open MySQL installed location > MySQL Server 8.0 > bin and copy the path (eg: Copy C:\Program Files\MySQL\MySQL Server 8.0\bin)
 
 * Open This PC > Right Click > Properties > Advanced system settings > Environment Variables > Select "Path" and click Edit
