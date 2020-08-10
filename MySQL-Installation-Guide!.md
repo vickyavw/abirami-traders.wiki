@@ -15,3 +15,9 @@
 * Now MySQL is ready to go! Open init-setup.sql file in our project directory and execute all the MySQL commands in your current command prompt
 
 * Done!
+
+
+## FAQs for common issue
+1. What to do if MySQL is installed in different port other than 3306?
+   * Try changing the port.
+   * If not able to change, update the HibernateConfig file with the customised port in https://github.com/vickyavw/abirami-traders/blob/1.0/src/main/java/com/abirami/dao/HibernateConfig.java#L21. All DB connection settings are here. database_name, port, username, password can be configured here.
