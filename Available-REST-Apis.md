@@ -4,7 +4,7 @@ $ ./gradlew appRun
 ```
 
 ### APIs
-* Get all items
+## Get all items
     - Method: `GET`
     - URL: `localhost:8080/api/products`
     - Query Params (optional) :
@@ -16,27 +16,27 @@ $ ./gradlew appRun
       * `pageNumber` - Default is 1 - Used for pagination along with pageSize to read page wise. 
     - Response body data type: JSON -List of Product objects
     - Success code: 200 Ok
-* Add new item
+## Add new item
     - Method: `POST`
     - URL: `localhost:8080/api/products`
     - Response body data type: JSON - Product object
     - Success code: 200 Created
-* Get an item
+## Get an item
     - Method: `GET`
     - URL: `localhost:8080/api/products/{productId}`
     - Response body data type: JSON - Product object
     - Success code: 200 Ok
-* Update an item
+## Update an item
     - Method: `PUT`
     - URL: `localhost:8080/api/products/{productId}`
     - Request body data type: JSON
     - Response body data type: JSON - Product object
     - Success code: 200 Ok
-* Delete an item
+## Delete an item
     - Method: `DELETE`
     - URL: `localhost:8080/api/products/{productId}`
     - Success code: 204 No Content
-* Get items based on conditions
+## Get items based on conditions
     - Method: `GET`
     - URL: `localhost:8080/api/products/query`
     - Query Params (optional) :
@@ -48,7 +48,7 @@ $ ./gradlew appRun
       * `pageNumber` - Default is 1 - Used for pagination along with pageSize to read page wise. 
     - Response body data type: JSON - List of Products.
     - Success code: 200 Ok
-* Get related products - Relation is based on same category and same format of the product that is sent
+## Get related products - Relation is based on same category and same format of the product that is sent
     - Method: `GET`
     - URL: `localhost:8080/api/products/related/{productId}`
     - Query Params (optional) :
