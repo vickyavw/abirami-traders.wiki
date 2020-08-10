@@ -1,3 +1,4 @@
+## Installation Guide!
 * Download MySQL 8.0.21 from this link- https://dev.mysql.com/downloads/windows/installer/8.0.html  (download large file)
 
 * Install MySQL on your machine
